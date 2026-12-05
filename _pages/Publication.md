@@ -25,18 +25,31 @@ nav: true
 
 ### Working Papers
 
-1. **Wang, L.**, Huang, L., Gopal, R. Exposure-Driven Behavior Risk in Generative AI: A Framework for Adaptive Behavior-Aware Governance (Under final preparation for ***Information Systems Research***)
-1. Lin, Q., Tian, J., **Wang, L.** and Jia, N. Is Algorithm Enough? An Informational Perspective on Viewer Targeting in Live-Streaming Commerce (Under review at ***Information Systems Research***)
+1. **Wang, L.**, Min, H., Duddu, V., Saha, K., and Das Swain, V. When AI Supports Emotionally Demanding Service Work: Experimental Evidence from Customer Service Interactions. (Under review at ***Information Systems Research***)
+
+2. **Wang, L.** and Gopal, R. Ask Again or Ask Differently? What Randomness and Revision Are Worth to Users of Generative AI. (Under review at ***Information Systems Research***)
+
+3. Lin, Q., Tian, J., **Wang, L.** and Jia, N. Algorithmic Viewer Targeting and Post-Acquisition Alignment in Livestream Commerce. (Under Review at ***Journal of Management Information Systems***)
+
+4. Liu, Y., **Wang, L.**, Yang, S, and Yu, S. Who Says It and How They Say It: Field Evidence from a Digital Nudging Experiment on Sustainable Farming. (Under final preparation for ***Information Systems Research***)
+
+
 <br>
 
 ### Work-in-Progress
-1. When Empathy Meets Efficiency: How Compassionate AI Coworkers Support Emotional Regulation and Performance in Customer Service (with Min, H., Duddu, V., Saha, K., and Das Swain, V.)
-1. Imitation, Experimentation, and Mastery: Unpacking Learning Strategies in Generative AI Communities (with Dennis, A. R. and Kan, Y.)
-1. Who Says It and How They Say It: Field Evidence from a Digital Nudging Experiment on Sustainable Farming (with Liu, Y., Yang, S, and Yu, S.)
+
+1. Seeing Is Steering: Exogenous Idea Shocks and Direction Sourcing in Generative AI Feeds. Data Analysis Completed. (with Kan, R. and Dennis, A. R.)
+2. Same Model, Different Reach: How Interface Design Shapes Capability Realization in Generative AI. Data Analysis Phase. (with Lee, B.)
+3. Behavioral Adaptation to a Generative AI Capacity Upgrade. Data Analysis Phase. (with Cao, J.)
+4. How Should an AI Interviewer Search for Customer Knowledge, and Who Should Steer It? Data Collection Phase. (with Kang, P. and Bala, H.)
+
 <br>
 
 
 ### Conference Papers and Presentations
+1. **Wang, L.**, Min, H., Duddu, V., Saha, K., and Das Swain, V. When Empathy Meets Efficiency: How Compassionate AI Coworkers Support Emotional Regulation and Performance in Customer Service. 2026 Conference on Artificial Intelligence, Machine Learning, and Business Analytics, Philadelphia, December 2026.
+1. **Wang, L.**, Min, H., Duddu, V., Saha, K., and Das Swain, V. When Empathy Meets Efficiency: How Compassionate AI Coworkers Support Emotional Regulation and Performance in Customer Service. Conference on Information Systems and Technology (CIST), San Francisco, October 2026.
+1. **Wang, L.**, Min, H., Duddu, V., Saha, K., and Das Swain, V. When Empathy Meets Efficiency: How Compassionate AI Coworkers Support Emotional Regulation and Performance in Customer Service.  NYU Stern’s Workshop on AI and the Future of Collaborative Innovation, New York, October 2026.
 1. **Wang, L.**, Min, H., Duddu, V., Saha, K., and Das Swain, V. When Empathy Meets Efficiency: How Compassionate AI Coworkers Support Emotional Regulation and Performance in Customer Service. Wharton’s AI and the Future of Work conference, Philadelphia, May 2026.
 1. **Wang, L.**, Huang, L. and Gopal, R. From Slip to Spiral: Behavioral Implications of Boundary-Pushing AI-Generated Content for Platform Governance. Workshop on Information Technology and Systems (WITS), Nashville, December 2025. 
 1. Lin, Q., Tian, J., **Wang, L.** and Jia, N. Is Algorithm Enough? An Informational Perspective on Viewer Targeting in Live-Streaming Commerce. International Conference on Information Systems (ICIS), Nashville, December 2025.

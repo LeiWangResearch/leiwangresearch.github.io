@@ -33,6 +33,7 @@ Associate Editor, 2020 <br>
 Associate Editor, 2019 <br>
   
 **Conference on Information Systems and Technology (CIST)**  <br>
+Program Committee Member, 2026 <br>
 Program Committee Member, 2025 <br>
 Program Committee Member, 2024 <br>
 Program Committee Member, 2023 <br>
@@ -45,6 +46,7 @@ Program Committee Member, 2015 <br>
 Program Committee Member, 2014 <br>
   
 **Workshop on Information Technology and Systems (WITS)**  <br>
+Program Committee Member, 2026 <br>
 Program Committee Member, 2025 <br>
 Program Committee Member, 2024 <br>
 Conference Co-Chair, 2023 <br>
@@ -98,9 +100,9 @@ Information Systems Frontiers <br>
 
  
 ### Conference Reviewer
-Conference on Information Systems and Technology (CIST)，2013, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25 <br>
+Conference on Information Systems and Technology (CIST)，2013, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26 <br>
 International Conference on Information Systems (ICIS)，2012, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25 <br>
-Workshop on Information Technology and Systems (WITS)， 2013, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25 <br>
-Hawaii International Conference on System Sciences (HICSS)， 2014, 15, 16, 22, 23 <br>
+Workshop on Information Technology and Systems (WITS)， 2013, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26 <br>
+Hawaii International Conference on System Sciences (HICSS)， 2014, 15, 16, 22, 23, 26<br>
 
 
