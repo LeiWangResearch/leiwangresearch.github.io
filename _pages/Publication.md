@@ -38,10 +38,10 @@ nav: true
 
 ### Work-in-Progress
 
-1. Seeing Is Steering: Exogenous Idea Shocks and Direction Sourcing in Generative AI Feeds. Data Analysis Completed. (with Kan, R. and Dennis, A. R.)
-2. Same Model, Different Reach: How Interface Design Shapes Capability Realization in Generative AI. Data Analysis Phase. (with Lee, B.)
-3. Behavioral Adaptation to a Generative AI Capacity Upgrade. Data Analysis Phase. (with Cao, J.)
-4. How Should an AI Interviewer Search for Customer Knowledge, and Who Should Steer It? Data Collection Phase. (with Kang, P. and Bala, H.)
+1. Seeing Is Steering: Exogenous Idea Shocks and Direction Sourcing in Generative AI Feeds. (with Kan, R. and Dennis, A. R.)
+2. Same Model, Different Reach: How Interface Design Shapes Capability Realization in Generative AI. (with Lee, B.)
+3. Behavioral Adaptation to a Generative AI Capacity Upgrade. (with Cao, J.)
+4. How Should an AI Interviewer Search for Customer Knowledge, and Who Should Steer It? (with Kang, P. and Bala, H.)
 
 <br>
 
