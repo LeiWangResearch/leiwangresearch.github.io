@@ -1,50 +1,180 @@
-/******************************************************************************
- * Content
+/*******************************************************************************
+ * Pages: home profile band, page column, section headings and lists.
+ * Vertical gaps are defined only here, from the tokens in _variables.scss.
  ******************************************************************************/
 
-body {
-  padding-bottom: 70px;
-  color: var(--global-text-color);
-  background-color: var(--global-bg-color);
+/* ---------------------------------------------------------------- home profile band */
 
-  h1, h2, h3, h4, h5, h6 {
-    scroll-margin-top: 66px;
-  }
+.profile-band {
+  background: var(--cream);
+  border-bottom: 1px solid var(--rule-cream);
 }
-
-body.fixed-top-nav {
-  // Add some padding for the nav-bar.
-  padding-top: 56px;
-}
-
-body.sticky-bottom-footer {
-  // Remove padding below footer.
-  padding-bottom: 0;
-}
-
-.container {
-  max-width: $max-content-width;
-}
-
-// Profile
 .profile {
-  img {
-    width: 50%;
+  display: grid;
+  grid-template-columns: 184px 1fr;
+  gap: var(--s-6);
+  align-items: start;
+  padding-top: var(--s-7);
+  padding-bottom: var(--s-7);
+}
+.profile-photo {
+  width: 184px;
+  height: 184px;
+  border-radius: 3px;
+  object-fit: cover;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.06);
+}
+.profile h1 {
+  font-family: var(--font-serif);
+  font-size: var(--fs-name);
+  font-weight: 600;
+  line-height: var(--lh-tight);
+  margin: 0 0 var(--s-3);
+  color: var(--ink);
+  letter-spacing: -0.005em;
+}
+.profile-text p { margin: 0 0 var(--s-4); }
+.profile-text p:last-child { margin-bottom: 0; }
+.profile-text .affiliation {
+  color: var(--ink-2);
+  line-height: 1.6;
+}
+.profile-links {
+  margin: 0;
+  color: var(--ink-2);
+}
+.profile-links a,
+.profile-links a:visited {
+  font-weight: 600;
+  color: var(--crimson);
+  text-decoration: underline;               /* same subtle underline as content links */
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+  text-decoration-color: rgba(153, 0, 0, 0.38);
+  white-space: nowrap;
+}
+.profile-links a:hover { text-decoration-color: currentColor; }
+.profile-links strong { font-weight: inherit; }
+
+@media (max-width: 640px) {
+  .profile {
+    grid-template-columns: 1fr;
+    gap: var(--s-5);
+    padding-top: var(--s-6);
+    padding-bottom: var(--s-6);
+  }
+  .profile-photo {
+    width: 136px;
+    height: 136px;
   }
 }
 
-// TODO: redefine content layout.
+/* ---------------------------------------------------------------- page column */
 
+.page {
+  padding-top: var(--s-7);
+  padding-bottom: var(--s-8);
+}
+.page-title {
+  font-family: var(--font-serif);
+  font-size: var(--fs-xl);
+  font-weight: 600;
+  line-height: var(--lh-tight);
+  margin: 0 0 var(--section-gap);   /* same gap as above every other section heading */
+  color: var(--ink);
+}
+.page-description {
+  color: var(--ink-2);
+  margin: calc(-1 * var(--s-4)) 0 var(--s-6);
+}
 
-/******************************************************************************
- * Publications
- ******************************************************************************/
+.page-content > :first-child { margin-top: 0; }
+.page-content > :last-child { margin-bottom: 0; }
 
-// TODO: redefine publications layout.
+/* section headings: same look whichever level kramdown emits */
+.page-content h2,
+.page-content h3 {
+  font-family: var(--font-serif);
+  font-size: var(--fs-lg);
+  font-weight: 600;
+  line-height: var(--lh-tight);
+  color: var(--crimson);
+  margin: var(--section-gap) 0 var(--s-4);
+  padding-bottom: var(--s-2);
+  border-bottom: 1px solid var(--rule);
+  scroll-margin-top: var(--s-4);
+}
+.page-content h2 strong,
+.page-content h3 strong { font-weight: inherit; }
 
+.page-content p { margin: 0 0 var(--s-4); }
+.page-content ul,
+.page-content ol {
+  margin: 0 0 var(--s-5);
+  padding: 0;
+}
 
-/*****************************************************************************
-* Projects
-*****************************************************************************/
+/* plain one-line lists: education, membership, awards, reviewer, roles, terms */
+.page-content ul { list-style: none; }
+.page-content ul > li {
+  margin: 0 0 var(--item-gap);
+  line-height: var(--lh-list);
+  padding-left: 1.25em;      /* hanging indent: a wrapped item's continuation lines */
+  text-indent: -1.25em;      /* are indented, so they cannot be mistaken for the next item */
+}
+.page-content ul > li:last-child { margin-bottom: 0; }
 
-// TODO: redefine projects layout.
+/* group label: a paragraph that is only a <strong> (conference name, course).
+ * NOTE for editors: :only-child ignores text nodes, so a paragraph of plain text with exactly one
+ * **bold** phrase and no other element would also get this style (bold phrase on its own line).
+ * Keep group labels as a line that is only **...**; in prose, avoid a single lone bold phrase
+ * (see README.md). */
+.page-content p > strong:only-child {
+  display: block;            /* block, not inline-block: no parent-line strut, so the label */
+  line-height: 1.4;          /* sits exactly 8px above its first item, wrapped or not */
+  font-size: var(--fs-md);
+  font-weight: 600;
+  color: var(--ink);
+}
+.page-content p + ul { margin-top: calc(var(--s-2) - var(--s-4)); }
+
+/* numbered publication lists: muted right-aligned numbers, hanging indent */
+.page-content ol {
+  list-style: none;
+  counter-reset: entry;
+  padding-left: 2.75rem;
+}
+.page-content ol > li {
+  counter-increment: entry;
+  position: relative;
+  margin: 0 0 var(--entry-gap);
+  line-height: var(--lh-list);
+}
+.page-content ol > li:last-child { margin-bottom: 0; }
+.page-content ol > li::before {
+  content: counter(entry) ".";
+  position: absolute;
+  left: -2.75rem;
+  width: 2.1rem;
+  text-align: right;
+  font-size: var(--fs-sm);
+  line-height: calc(var(--fs-base) * 1.55);
+  color: var(--ink-2);
+  font-variant-numeric: tabular-nums;
+}
+.page-content strong > em {          /* journal name: ***Journal*** */
+  font-style: italic;
+  font-weight: 600;
+}
+
+@media (max-width: 640px) {
+  .page {
+    padding-top: var(--s-6);
+    padding-bottom: var(--s-7);
+  }
+  .page-content ol { padding-left: 2.1rem; }
+  .page-content ol > li::before {
+    left: -2.1rem;
+    width: 1.6rem;
+  }
+}

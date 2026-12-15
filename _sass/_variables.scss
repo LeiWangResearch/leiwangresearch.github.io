@@ -1,37 +1,60 @@
 /*******************************************************************************
- * Variables used throughout the theme.
- * To adjust anything, simply edit the variables below and rebuild the theme.
+ * Design tokens (colour, type, spacing, layout).
+ * IU Crimson is the single accent; IU Cream is the neutral surface.
+ * Every vertical gap on the site comes from the spacing tokens below.
  ******************************************************************************/
 
+:root {
+  /* colour */
+  --crimson: #990000;        /* IU Crimson: links, active nav, section headings, focus ring */
+  --crimson-dark: #6E0000;   /* link hover */
+  --crimson-tint: #F5E6E6;   /* hover wash behind nav items */
+  --cream: #EEEDEB;          /* IU Cream: profile band, footer */
+  --ink: #1F1F1F;            /* body text */
+  --ink-2: #4A4744;          /* secondary text: affiliation, footer, list numbers */
+  --rule: #D9D6D1;           /* hairlines on white */
+  --rule-cream: #CFCBC5;     /* hairlines on cream */
+  --bg: #FFFFFF;
+  --focus: #990000;
 
-// Colors
-$red-color:           #FF3636 !default;
-$red-color-dark:      #B71C1C !default;
-$orange-color:        #F29105 !default;
-$blue-color:          #0076df !default;
-$blue-color-dark:     #00369f !default;
-$cyan-color:          #2698BA !default;
-$light-cyan-color:    lighten($cyan-color, 25%);
-$green-color:         #00ab37 !default;
-$green-color-lime:    #B7D12A !default;
-$green-color-dark:    #009f06 !default;
-$green-color-light:   #ddffdd !default;
-$green-color-bright:  #11D68B !default;
-$purple-color:        #B509AC !default;
-$light-purple-color:  lighten($purple-color, 25%);
-$pink-color:          #f92080 !default;
-$pink-color-light:    #ffdddd !default;
-$yellow-color:        #efcc00 !default;
+  /* type */
+  --font-serif: "Iowan Old Style", "Sitka Text", Charter, "Bitstream Charter", Georgia, "Times New Roman", serif;
+  --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+  --fs-sm: 0.9375rem;   /* 15: nav, footer, list numbers */
+  --fs-base: 1.0625rem; /* 17: body and all list entries */
+  --fs-md: 1.125rem;    /* 18: group labels (conference, course) */
+  --fs-lg: 1.5rem;      /* 24: section headings */
+  --fs-xl: 2.25rem;     /* 36: page title */
+  --fs-name: 2.5rem;    /* 40: name on the home page */
+  --lh-tight: 1.2;
+  --lh-list: 1.55;
+  --lh-body: 1.65;
 
-$grey-color:          #828282 !default;
-$grey-color-light:    lighten($grey-color, 40%);
-$grey-color-dark:     #1C1C1D;
+  /* space (4-pt scale) */
+  --s-1: 4px;
+  --s-2: 8px;
+  --s-3: 12px;
+  --s-4: 16px;
+  --s-5: 24px;
+  --s-6: 32px;
+  --s-7: 48px;
+  --s-8: 64px;
 
-$white-color: #ffffff !default;
-$black-color: #000000 !default;
+  /* layout */
+  --measure: 40.5rem;        /* content column, about 75 characters at 17px */
+  --gutter: 24px;
+  --section-gap: 48px;       /* space above every section heading */
+  --entry-gap: 12px;         /* between publication entries */
+  --item-gap: 4px;           /* between one-line items */
+}
 
-
-// Theme colors
-
-$code-bg-color-light:     rgba($purple-color, 0.05);
-$code-bg-color-dark:      #2c3237 !default;
+@media (max-width: 640px) {
+  :root {
+    --fs-base: 1rem;
+    --fs-lg: 1.3125rem;
+    --fs-xl: 1.875rem;
+    --fs-name: 2rem;
+    --gutter: 20px;
+    --section-gap: 40px;
+  }
+}

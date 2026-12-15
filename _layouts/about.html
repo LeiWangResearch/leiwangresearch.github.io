@@ -1,54 +1,25 @@
 ---
 layout: default
 ---
-
-<div class="post">
-
-  <header class="post-header">
-    {% if page.profile %}
-    <div class="profile float-{% if page.profile.align == 'left' %}left{% else %}right{% endif %}">
-      {% if page.profile.image %}
-      <img class="img-fluid" src="{{ page.profile.image | prepend: '/assets/img/' | relative_url }}">
-      {% endif %}
-      {% if page.profile.address %}
-        <div class="address">
-          {{ page.profile.address }}
-        </div>
-      {% endif %}
+{%- comment -%}
+  Home page. _pages/About.md holds the text; everything above the marker
+  <!-- end-profile --> goes into the cream profile band next to the photo,
+  everything below it (Bio, Education, Membership) into the page column.
+{%- endcomment -%}
+{%- assign parts = content | split: '<!-- end-profile -->' -%}
+<section class="profile-band" aria-labelledby="name">
+  <div class="wrap profile">
+    {%- if page.profile.image %}
+    <img class="profile-photo" src="{{ page.profile.image | prepend: '/assets/img/' | relative_url }}" alt="{{ site.title }}" width="184" height="184">
+    {%- endif %}
+    <div class="profile-text">
+      <h1 id="name">{% if site.title == "blank" %}{{ site.first_name }} {{ site.last_name }}{% else %}{{ site.title }}{% endif %}</h1>
+      {{ parts[0] }}
     </div>
-    {% endif %}
-    <h1 class="post-title" style="font-size:28px">
-     {% if site.title == "blank" %}<span class="font-weight-bold">{{ site.first_name }}</span> {{ site.middle_name }} {{ site.last_name }}{% else %}{{ site.title }}{% endif %}
-    </h1>
-     <p class="desc">{{ page.description }}</p>
-  
-
-  <article>
-    
-  </header>
-
-    <div class="clearfix">
-      {{ content }}
-    </div>
-
-    {% if page.news %}
-      {% include news.html %}
-    {% endif %}
-
-    {% include highlights.html %}
-
-    {% if page.selected_papers %}
-      {% include selected_papers.html %}
-    {% endif %}
-
- {% if page.social %}
-    <div class="social">
-      <div class="contact-icons">
-        {% include social.html %}
-      </div>
-      <div class="contact-note">{{ site.contact_note }}</div>
-    </div>
-    {% endif %} 
-  </article> 
-
+  </div>
+</section>
+<div class="wrap page">
+  <div class="page-content">
+    {{ parts[1] }}
+  </div>
 </div>

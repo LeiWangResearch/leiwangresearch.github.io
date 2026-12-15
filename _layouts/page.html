@@ -1,15 +1,12 @@
 ---
 layout: default
 ---
-<div class="post">
-
-  <header class="post-header">
-    <h1 class="post-title">{{ page.title }}</h1>
-    <p class="post-description">{{ page.description }}</p>
-  </header>
-
-  <article>
+<div class="wrap page">
+  <h1 class="page-title">{{ page.title }}</h1>
+  {%- if page.description and page.description != "" %}
+  <p class="page-description">{{ page.description }}</p>
+  {%- endif %}
+  <div class="page-content">
     {{ content }}
-  </article>
-
+  </div>
 </div>

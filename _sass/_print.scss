@@ -1,0 +1,77 @@
+/*******************************************************************************
+ * Print: black on white, no navigation, no coloured bands.
+ ******************************************************************************/
+
+@media print {
+  @page { margin: 18mm 16mm; }
+  :root {
+    --fs-base: 10.5pt;
+    --section-gap: 18pt;
+  }
+  body {
+    color: #000;
+    background: #fff;
+    min-height: 0;
+    display: block;
+  }
+  .site-nav,
+  .skip-link { display: none !important; }
+  .site-header { border: 0; }
+  .site-header .wrap {
+    min-height: 0;
+    padding: 0;
+  }
+  .profile-band,
+  .site-footer {
+    background: none;
+    border: 0;
+  }
+  .profile {
+    padding: 0 0 12pt;
+    grid-template-columns: 30mm 1fr;
+    gap: 8mm;
+  }
+  .profile-photo {
+    width: 30mm;
+    height: 30mm;
+  }
+  .wrap {
+    max-width: none;
+    padding: 0;
+  }
+  .page { padding: 0; }
+  a,
+  a:visited,
+  .profile-links a,
+  .profile-links a:visited {
+    color: #000;
+    text-decoration-color: #777;
+  }
+  .profile-links a::after {
+    content: " <" attr(href) ">";
+    font-weight: 400;
+    font-size: 9pt;
+    white-space: normal;
+  }
+  .page-content h2,
+  .page-content h3 {
+    color: #000;
+    border-color: #999;
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+  .page-content li {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+  .page-content ol > li::before { color: #000; }
+  .site-footer {
+    font-size: 8.5pt;
+    margin-top: 12pt;
+    color: #000;
+  }
+  .site-footer .wrap {
+    padding: 6pt 0 0;
+    border-top: 0.5pt solid #999;
+  }
+}

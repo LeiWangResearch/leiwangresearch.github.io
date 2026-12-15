@@ -3,13 +3,10 @@
 ---
 @charset "utf-8";
 
-// Dimensions
-$max-content-width: {{ site.max_width }};
-
+// Design: redesign/design/DESIGN.md. Plain CSS custom properties, no frameworks.
 @import
   "variables",
-  "themes",
-  "layout",
   "base",
-  "distill"
+  "layout",
+  "print"
 ;
