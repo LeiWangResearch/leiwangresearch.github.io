@@ -56,6 +56,7 @@ nav: true
 - Program Committee Member, 2026
 - Program Committee Member, 2025
 - Program Committee Member, 2024
+- Discussant, 2025
 - Conference Co-Chair, 2023
 - Program Committee Member, 2023
 - Program Committee Member, 2022
