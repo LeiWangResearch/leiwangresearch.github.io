@@ -10,7 +10,7 @@ nav: true
 Kelley School of Business Research Award, Indiana University, 2026 <br>
 Faculty Assistance in Data Science Fellowship, Indiana University, 2026 <br>
 GenAI Faculty Fellow, Indiana University, 2025 <br>
-Smeal Small Research Award, Penn State, 2017 <br>
+Smeal Small Research Grant, Penn State, 2017 <br>
 INFORMS ISS Nunamaker-Chen Dissertation Award, 2015 <br>
 Smeal Small Research Award, Penn State, 2014 <br>
 OPIM Outstanding PhD Student Scholar Award, UConn, 2013 <br>
