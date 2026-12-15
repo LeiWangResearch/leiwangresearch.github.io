@@ -5,6 +5,12 @@ permalink: /Teaching/
 nav: true
 ---
 ### Kelley School of Business, Indiana University
+**BUS-S306, Digital Solutions With AI**<br>
+Spring 2027 (2 sections)<br>
+
+**BUS-S552, Artificial Intelligence in Business**<br>
+Spring 2027 (3 sections)<br>
+
 **BUS-S355, Digital Solutions With AI**<br>
 Spring 2026 (2 sections: in-person)<br>
 
