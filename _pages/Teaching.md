@@ -45,10 +45,6 @@ nav: true
 - Spring 2015 (2 sections: in-person)
 - Fall 2014 (1 section: in-person)
 
-**SCIS 597, Ph.D. Seminar**
-
-- Spring 2023 (Guest Lecture on Machine Learning and Artificial Intelligence)
-
 ### School of Business, University of Connecticut
 
 **OPIM 3103, Business Information Systems**
@@ -64,3 +60,9 @@ nav: true
 
 - Spring 2011 (1 section: online)
 - Fall 2010 (1 section: online)
+
+### Guest Lectures
+
+**SCIS 597, Ph.D. Seminar, Smeal College of Business, Pennsylvania State University**
+
+- Spring 2023 (Machine Learning and Artificial Intelligence)
