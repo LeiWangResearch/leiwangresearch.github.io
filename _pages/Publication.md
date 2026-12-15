@@ -20,7 +20,7 @@ nav: true
 1. Guo, H., Zhang, D., Liu, S., **Wang, L.**, Ding, Y. (2021). [Bitcoin price forecasting: A perspective of underlying blockchain transactions](https://doi.org/10.1016/j.dss.2021.113650). ***Decision Support Systems***, 151, 113650.
 1. **Wang, L.**, Gunasti, K., Shankar, R., Pancras, J., Gopal, R. (2020). [Impact of Gamification on Perceptions of Word-of-Mouth Contributors and Actions of Word-of-Mouth Consumers](https://misq.umn.edu/impact-of-gamification-on-perceptions-of-word-of-moutn-contributors-and-actions-of-word-of-mouth-consumers.html). ***MIS Quarterly***, 44(4), 1987-2012. [UTD24, FT50]
 1. **Wang, L.**, Gopal, R., Shankar, R., Pancras, J. (2015). [On the brink: Predicting business failure with mobile location-based checkins](https://doi.org/10.1016/j.dss.2015.04.010). ***Decision Support Systems***, 76, 3-13.
-1. Ba, S., **Wang, L.**  (Listed Alphabetically) (2013). [Digital Health Communities: The Effect of Their Motivation Mechanisms](https://doi.org/10.1016/j.dss.2013.01.003). ***Decision Support Systems***, 55, 941-947.
+1. Ba, S., **Wang, L.**  (Listed Alphabetically) (2013). [Digital Health Communities: The Effect of Their Motivation Mechanisms](https://doi.org/10.1016/j.dss.2013.01.003). ***Decision Support Systems***, 55(4), 941-947.
 <br>
 
 ### Working Papers
