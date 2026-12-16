@@ -67,6 +67,10 @@ nav: true
 
 - Fall 2026
 
+**BUS-S579, Information Systems Research and AI, Kelley School of Business, Indiana University**
+
+- Spring 2026
+
 **SCIS 597, Ph.D. Seminar, Smeal College of Business, Pennsylvania State University**
 
 - Spring 2023 (Machine Learning and Artificial Intelligence)
