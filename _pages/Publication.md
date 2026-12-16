@@ -56,7 +56,7 @@ nav: true
 1. Hou, J., **Wang, L.**, Wang, G., Wang, J., Yang, S. The Double-Edged Roles of Generative AI in the Creative Process: Experiments on Design Work. Wharton’s AI and the Future of Work conference, Philadelphia, May 2024.
 1. **Wang, L.**, Huang, L., Gopal, R. Understanding the NSFW Conundrum in Generative AI: How It Affects User Responses and Moderation Tactics. Biz AI Conference, Dallas, March 2024.
 1. **Wang, L.**, Zhang, Y., Ho, Y. Game for Brainstorm: The Impact of a Badge System on Knowledge Sharing. Conference on Information Systems and Technology (CIST), October 2023.
-1. **Wang, L.**, Zhang, Y., Ho, Y. Game for Brainstorm: The Impact of a Badge System on Knowledge Sharing. INFORMS Annual Meeting, October 2023.
+1. **Wang, L.**, Zhang, Y., Ho, Y. Game for Brainstorm: The Impact of a Badge System on Knowledge Sharing. INFORMS Annual Meeting, Phoenix, October 2023.
 1. Wang, G., Wang, J., **Wang, L.** Impact of Generative AI on the Production of Creative Tasks. The annual Symposium on Statistical Challenges in Electronic Commerce Research (SCECR), June 2023.
 1. **Wang, L.**, Zhang, Y., Ho, Y. Game for Brainstorm: The Impact of a Badge System on Knowledge Sharing. The 33rd Annual Conference of Production and Operations Management (POMS), May 2023.
 1. Liu, Y., **Wang, L.**, Yang, S., Wang, Y. Gamified Live Streaming: Is Avatar Better than Human Being? The 33rd Annual Conference of Production and Operations Management (POMS), May 2023.
