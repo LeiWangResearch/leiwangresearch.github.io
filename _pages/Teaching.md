@@ -63,6 +63,10 @@ nav: true
 
 ### Guest Lectures
 
+**BUS-S600, Introduction to IS Research, Kelley School of Business, Indiana University**
+
+- Fall 2026
+
 **SCIS 597, Ph.D. Seminar, Smeal College of Business, Pennsylvania State University**
 
 - Spring 2023 (Machine Learning and Artificial Intelligence)
