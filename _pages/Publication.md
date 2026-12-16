@@ -44,7 +44,7 @@ nav: true
 1. **Wang, L.**, Huang, L. and Gopal, R. From Slip to Spiral: Behavioral Implications of Boundary-Pushing AI-Generated Content for Platform Governance. Workshop on Information Technology and Systems (WITS), Nashville, December 2025.
 1. Lin, Q., Tian, J., **Wang, L.** and Jia, N. Is Algorithm Enough? An Informational Perspective on Viewer Targeting in Live-Streaming Commerce. International Conference on Information Systems (ICIS), Nashville, December 2025.
 1. Lin, Q., Tian, J., **Wang, L.** and Jia, N. Is Algorithm Enough? An Informational Perspective on Viewer Targeting in Live-Streaming Commerce. INFORMS Annual Meeting, Atlanta, October 2025.
-1. **Wang, L.**, Lee, B. How Costs Influence Preferences for Control in Generative AI: Human-Guided vs GenAI-Based Delegated Search. Conference on Information Systems and Technology (CIST), October 2025.
+1. **Wang, L.**, Lee, B. How Costs Influence Preferences for Control in Generative AI: Human-Guided vs GenAI-Based Delegated Search. Conference on Information Systems and Technology (CIST), Atlanta, October 2025.
 1. **Wang, L.**, Huang, L. and Gopal, R. From Slip to Spiral: Behavioral Implications of Boundary-Pushing AI-Generated Content for Platform Governance. Fisher AI in Business Conference at Ohio State University, Columbus, October 2025.
 1. **Wang, L.**, Lee, B. How Costs Influence Preferences for Control in Generative AI: Human-Guided vs GenAI-Based Delegated Search. AI and Collaborative Innovation Conference at NYU Stern, New York city, September 2025.
 1. **Wang, L.**, Huang, L. and Gopal, R. From Slip to Spiral: Behavioral Implications of Boundary-Pushing AI-Generated Content for Platform Governance. MIS Quarterly Special Issue Workshop on AI and IA, Virtual, July 2025.
