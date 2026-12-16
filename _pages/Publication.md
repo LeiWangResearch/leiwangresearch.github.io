@@ -51,7 +51,7 @@ nav: true
 1. Hou, J., **Wang, L.**, Wang, G., Wang, J., Yang, S. The Double-Edged Roles of Generative AI in the Creative Process: Experiments on Design Work. The 35th Annual Conference of Production and Operations Management (POMS), Atlanta, May 2025.
 1. **Wang, L.**, Lee, B. How Costs Influence Preferences for Control in Generative AI: Human-Guided vs GenAI-Based Delegated Search. Biz AI Conference, Dallas, March 2025.
 1. Liu, Y., **Wang, L.**, Yang, S., Wang, Y. AI-Powered Digital Streamers in Online Retail: Empirical Insights and Design Strategies from Experiments. INFORMS Annual Meeting, Seattle, October 2024.
-1. **Wang, L.**, Huang, L. and Gopal, R. The Influence of NSFW Content on User Interaction Dynamics in Generative AI and Its Implications for Content Moderation. Conference on Information Systems and Technology (CIST), October 2024.
+1. **Wang, L.**, Huang, L. and Gopal, R. The Influence of NSFW Content on User Interaction Dynamics in Generative AI and Its Implications for Content Moderation. Conference on Information Systems and Technology (CIST), Seattle, October 2024.
 1. Hou, J., **Wang, L.**, Wang, G., Wang, J., Yang, S. The Double-Edged Roles of Generative AI in the Creative Process: Experiments on Design Work. ISR Special Issue Workshop at Warwick Business School, Coventry, UK, September 2024.
 1. Hou, J., **Wang, L.**, Wang, G., Wang, J., Yang, S. The Double-Edged Roles of Generative AI in the Creative Process: Experiments on Design Work. Wharton’s AI and the Future of Work conference, May 2024.
 1. **Wang, L.**, Huang, L., Gopal, R. Understanding the NSFW Conundrum in Generative AI: How It Affects User Responses and Moderation Tactics. Biz AI Conference: AI Applications in Business Research, March 2024.
