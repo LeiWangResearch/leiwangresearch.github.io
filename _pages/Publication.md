@@ -49,7 +49,7 @@ nav: true
 1. **Wang, L.**, Lee, B. How Costs Influence Preferences for Control in Generative AI: Human-Guided vs GenAI-Based Delegated Search. AI and Collaborative Innovation Conference at NYU Stern, New York city, September 2025.
 1. **Wang, L.**, Huang, L. and Gopal, R. From Slip to Spiral: Behavioral Implications of Boundary-Pushing AI-Generated Content for Platform Governance. MIS Quarterly Special Issue Workshop on AI and IA, Virtual, July 2025.
 1. Hou, J., **Wang, L.**, Wang, G., Wang, J., Yang, S. The Double-Edged Roles of Generative AI in the Creative Process: Experiments on Design Work. The 35th Annual Conference of Production and Operations Management (POMS), Atlanta, May 2025.
-1. **Wang, L.**, Lee, B. How Costs Influence Preferences for Control in Generative AI: Human-Guided vs GenAI-Based Delegated Search. Biz AI Conference, March 2025.
+1. **Wang, L.**, Lee, B. How Costs Influence Preferences for Control in Generative AI: Human-Guided vs GenAI-Based Delegated Search. Biz AI Conference, Dallas, March 2025.
 1. Liu, Y., **Wang, L.**, Yang, S., Wang, Y. AI-Powered Digital Streamers in Online Retail: Empirical Insights and Design Strategies from Experiments. INFORMS Annual Meeting, Seattle, October 2024.
 1. **Wang, L.**, Huang, L. and Gopal, R. The Influence of NSFW Content on User Interaction Dynamics in Generative AI and Its Implications for Content Moderation. Conference on Information Systems and Technology (CIST), October 2024.
 1. Hou, J., **Wang, L.**, Wang, G., Wang, J., Yang, S. The Double-Edged Roles of Generative AI in the Creative Process: Experiments on Design Work. ISR Special Issue Workshop at Warwick Business School, Coventry, UK, September 2024.
