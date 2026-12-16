@@ -54,7 +54,7 @@ nav: true
 1. **Wang, L.**, Huang, L. and Gopal, R. The Influence of NSFW Content on User Interaction Dynamics in Generative AI and Its Implications for Content Moderation. Conference on Information Systems and Technology (CIST), Seattle, October 2024.
 1. Hou, J., **Wang, L.**, Wang, G., Wang, J., Yang, S. The Double-Edged Roles of Generative AI in the Creative Process: Experiments on Design Work. ISR Special Issue Workshop at Warwick Business School, Coventry, UK, September 2024.
 1. Hou, J., **Wang, L.**, Wang, G., Wang, J., Yang, S. The Double-Edged Roles of Generative AI in the Creative Process: Experiments on Design Work. Wharton’s AI and the Future of Work conference, Philadelphia, May 2024.
-1. **Wang, L.**, Huang, L., Gopal, R. Understanding the NSFW Conundrum in Generative AI: How It Affects User Responses and Moderation Tactics. Biz AI Conference: AI Applications in Business Research, March 2024.
+1. **Wang, L.**, Huang, L., Gopal, R. Understanding the NSFW Conundrum in Generative AI: How It Affects User Responses and Moderation Tactics. Biz AI Conference, Dallas, March 2024.
 1. **Wang, L.**, Zhang, Y., Ho, Y. Game for Brainstorm: The Impact of a Badge System on Knowledge Sharing. Conference on Information Systems and Technology (CIST), October 2023.
 1. **Wang, L.**, Zhang, Y., Ho, Y. Game for Brainstorm: The Impact of a Badge System on Knowledge Sharing. INFORMS Annual Meeting, October 2023.
 1. Wang, G., Wang, J., **Wang, L.** Impact of Generative AI on the Production of Creative Tasks. The annual Symposium on Statistical Challenges in Electronic Commerce Research (SCECR), June 2023.
