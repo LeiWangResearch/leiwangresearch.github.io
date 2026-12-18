@@ -7,6 +7,7 @@ nav: true
 
 ### Awards and Honors
 
+- AWS Cloud Credit for Research Award, Amazon Web Services, 2026
 - Kelley School of Business Research Award, Indiana University, 2026
 - Faculty Assistance in Data Science Fellowship, Indiana University, 2026
 - GenAI Faculty Fellow, Indiana University, 2025
