@@ -8,7 +8,7 @@ nav: true
 
 ### Journal Publications
 
-1. **Wang, L.**, Lee, B. (2026). [How Costs Influence Preferences for Control in Generative Artificial Intelligence (GenAI): Human-Guided vs. GenAI-Based Delegated Search](https://pubsonline.informs.org/doi/10.1287/isre.2025.1836). Articles in Advance. ***Information Systems Research*** [UTD24, FT50]
+1. **Wang, L.**, Lee, B. (2026). [How Costs Influence Preferences for Control in Generative Artificial Intelligence (GenAI): Human-Guided vs. GenAI-Based Delegated Search](https://pubsonline.informs.org/doi/10.1287/isre.2025.1836). ***Information Systems Research***, 37(4), 2660-2680. [UTD24, FT50]
 1. Liu, Y., **Wang, L.**, Yang, S., Wang, Y. (2026). [Artificial Intelligence-Powered Digital Streamers in Online Retail: Empirical Insights and Design Strategies from Experiments](https://pubsonline.informs.org/doi/10.1287/isre.2023.0024). ***Information Systems Research***, 37(2), 824-841. [UTD24, FT50]
 1. **Wang, L.**, Zhang, Y., Ho, Y. (2026). [Game for Brainstorm: The Impact of a Badge System on Knowledge Sharing](https://pubsonline.informs.org/doi/10.1287/isre.2023.0091). ***Information Systems Research***, 37(2), 716-735. [[Research News](https://blog.kelley.iu.edu/2025/10/29/professor-hopes-her-research-leads-to-better-gamification-systems-for-users-companies/)], [UTD24, FT50]
 1. Hou, J., **Wang, L.**, Wang, G., Wang, J., Yang, S. (Co-First Author). (2025). [The Double-Edged Roles of Generative AI in the Creative Process: Experiments on Design Work](https://pubsonline.informs.org/doi/10.1287/isre.2024.0937). Articles in Advance. ***Information Systems Research*** [UTD24, FT50]
