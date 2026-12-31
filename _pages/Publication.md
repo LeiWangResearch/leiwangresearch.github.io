@@ -25,7 +25,7 @@ nav: true
 
 1. **Wang, L.**, Min, H., Duddu, V., Saha, K., and Das Swain, V. When AI Supports Emotionally Demanding Service Work: Experimental Evidence from Customer Service Interactions. (Under review at ***Information Systems Research***)
 1. **Wang, L.** and Gopal, R. Ask Again or Ask Differently? What Randomness and Revision Are Worth to Users of Generative AI. (Under review at ***Information Systems Research***)
-1. Lin, Q., Tian, J., **Wang, L.** and Jia, N. Algorithmic Viewer Targeting and Post-Acquisition Alignment in Livestream Commerce. (Under Review at ***Journal of Management Information Systems***)
+1. Lin, Q., Tian, J., **Wang, L.** and Jia, N. Post-Acquisition Alignment in Livestream Commerce: Viewer Acquisition Source, Shared Communication, and Purchase Outcomes. (Under Review at ***Journal of Management Information Systems***)
 1. Liu, Y., **Wang, L.**, Yang, S, and Yu, S. Who Says It and How They Say It: Field Evidence from a Digital Nudging Experiment on Sustainable Farming. (Under final preparation for ***Information Systems Research***)
 
 ### Work-in-Progress
